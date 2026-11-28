@@ -1,0 +1,501 @@
+timestamp,location_id,station_name,river_basin,state,latitude,longitude,elevation_m,terrain_slope_deg,rainfall_mm,river_level_m,river_danger_level_m,temperature_c,humidity_pct,soil_moisture_pct,soil_type,flood_event,flood_severity,flood_within_next_24h
+2023-01-01 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.51,105.7,27.8,53.8,33.51,Alluvial Loam,0,0,0
+2023-01-01 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.16,50.52,26.8,53.3,33.52,Fine Silt,0,0,0
+2023-01-01 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.03,53.0,29.6,55.1,33.51,Black Cotton Soil,0,0,0
+2023-01-01 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.06,26.41,27.9,55.9,33.52,Coastal Alluvium,0,0,0
+2023-01-01 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.47,17.75,27.7,50.5,33.51,Deltaic Clay,0,0,0
+2023-01-01 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.55,31.09,29.7,50.0,33.5,Sandy Clay Loam,0,0,0
+2023-01-01 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.98,73.5,30.0,55.0,33.51,Red Sandy Loam,0,0,0
+2023-01-01 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.49,9.5,28.8,56.0,33.52,Alluvial Silty Clay,0,0,0
+2023-01-01 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.57,105.7,28.0,51.0,32.08,Alluvial Loam,0,0,0
+2023-01-01 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.27,50.52,29.5,51.6,32.08,Fine Silt,0,0,0
+2023-01-01 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.08,53.0,29.5,52.1,32.08,Black Cotton Soil,0,0,0
+2023-01-01 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.93,26.41,31.0,53.8,32.08,Coastal Alluvium,0,0,0
+2023-01-01 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.53,17.75,28.1,56.7,32.09,Deltaic Clay,0,0,0
+2023-01-01 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.54,31.09,28.5,58.3,32.08,Sandy Clay Loam,0,0,0
+2023-01-01 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,19.72,68.15,73.5,27.5,61.9,39.0,Red Sandy Loam,0,0,0
+2023-01-01 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.49,9.5,28.7,56.5,32.09,Alluvial Silty Clay,0,0,0
+2023-01-01 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.51,105.7,35.9,52.8,30.69,Alluvial Loam,0,0,0
+2023-01-01 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.22,50.52,35.7,54.2,30.69,Fine Silt,0,0,0
+2023-01-01 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,44.97,53.0,34.7,56.5,30.69,Black Cotton Soil,0,0,0
+2023-01-01 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.07,26.41,35.5,56.7,30.7,Coastal Alluvium,0,0,0
+2023-01-01 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.49,17.75,36.0,53.4,30.69,Deltaic Clay,0,0,0
+2023-01-01 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.59,31.09,34.1,54.4,30.69,Sandy Clay Loam,0,0,0
+2023-01-01 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.09,73.5,36.2,55.1,37.33,Red Sandy Loam,0,0,0
+2023-01-01 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.56,9.5,36.4,60.5,30.71,Alluvial Silty Clay,0,0,0
+2023-01-01 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.49,105.7,32.4,54.0,29.36,Alluvial Loam,0,0,0
+2023-01-01 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.23,50.52,35.2,63.0,29.37,Fine Silt,0,0,0
+2023-01-01 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.06,53.0,33.0,56.7,29.37,Black Cotton Soil,0,0,0
+2023-01-01 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.0,26.41,31.8,52.8,29.37,Coastal Alluvium,0,0,0
+2023-01-01 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,1.19,13.47,17.75,34.1,52.8,29.77,Deltaic Clay,0,0,0
+2023-01-01 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,18.23,24.57,31.09,33.8,61.8,35.76,Sandy Clay Loam,0,0,0
+2023-01-01 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.11,73.5,32.4,51.0,35.73,Red Sandy Loam,0,0,0
+2023-01-01 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.41,9.5,33.0,52.1,29.38,Alluvial Silty Clay,0,0,0
+2023-01-02 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.52,105.7,26.9,48.4,28.09,Alluvial Loam,0,0,0
+2023-01-02 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.22,50.52,26.0,53.0,28.12,Fine Silt,0,0,0
+2023-01-02 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,28.56,45.15,53.0,26.5,66.4,38.13,Black Cotton Soil,0,0,0
+2023-01-02 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.02,26.41,28.2,57.7,28.11,Coastal Alluvium,0,0,0
+2023-01-02 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.51,17.75,28.3,52.4,28.49,Deltaic Clay,0,0,0
+2023-01-02 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.53,31.09,28.3,54.7,34.25,Sandy Clay Loam,0,0,0
+2023-01-02 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.02,73.5,27.6,54.8,34.22,Red Sandy Loam,0,0,0
+2023-01-02 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.56,9.5,28.2,53.8,28.12,Alluvial Silty Clay,0,0,0
+2023-01-02 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.52,105.7,29.8,52.2,26.87,Alluvial Loam,0,0,0
+2023-01-02 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.23,50.52,28.4,57.6,26.91,Fine Silt,0,0,0
+2023-01-02 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.14,53.0,28.2,59.1,36.53,Black Cotton Soil,0,0,0
+2023-01-02 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.95,26.41,29.9,53.7,26.9,Coastal Alluvium,0,0,0
+2023-01-02 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.51,17.75,31.2,58.5,27.27,Deltaic Clay,0,0,0
+2023-01-02 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.55,31.09,30.3,66.5,32.81,Sandy Clay Loam,0,0,0
+2023-01-02 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.98,73.5,27.8,55.0,32.77,Red Sandy Loam,0,0,0
+2023-01-02 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.56,9.5,29.5,54.7,26.9,Alluvial Silty Clay,0,0,0
+2023-01-02 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,61.35,101.79,105.7,31.5,69.0,47.21,Alluvial Loam,0,0,0
+2023-01-02 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,2.26,46.29,50.52,33.0,61.3,26.54,Fine Silt,0,0,0
+2023-01-02 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.15,53.0,33.7,55.0,34.97,Black Cotton Soil,0,0,0
+2023-01-02 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.05,26.41,33.4,62.9,25.74,Coastal Alluvium,0,0,0
+2023-01-02 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.48,17.75,36.7,60.1,26.08,Deltaic Clay,0,0,0
+2023-01-02 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.49,31.09,34.7,57.4,31.4,Sandy Clay Loam,0,0,0
+2023-01-02 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.01,73.5,35.7,58.3,31.36,Red Sandy Loam,0,0,0
+2023-01-02 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,24.29,5.63,9.5,33.5,65.5,34.25,Alluvial Silty Clay,0,0,0
+2023-01-02 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.64,105.7,33.5,52.6,45.21,Alluvial Loam,0,0,0
+2023-01-02 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,22.74,46.22,50.52,31.3,59.9,33.36,Fine Silt,0,0,0
+2023-01-02 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.02,53.0,33.2,50.4,33.46,Black Cotton Soil,0,0,0
+2023-01-02 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.09,26.41,33.8,53.4,24.6,Coastal Alluvium,0,0,0
+2023-01-02 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.49,17.75,33.0,49.1,24.92,Deltaic Clay,0,0,0
+2023-01-02 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.61,31.09,35.0,59.4,30.05,Sandy Clay Loam,0,0,0
+2023-01-02 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.95,73.5,34.9,54.4,30.0,Red Sandy Loam,0,0,0
+2023-01-02 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.54,9.5,34.7,55.3,32.78,Alluvial Silty Clay,0,0,0
+2023-01-03 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.66,105.7,27.4,53.8,43.32,Alluvial Loam,0,0,0
+2023-01-03 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.31,50.52,26.6,51.0,31.93,Fine Silt,0,0,0
+2023-01-03 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,44.93,53.0,28.0,55.6,32.04,Black Cotton Soil,0,0,0
+2023-01-03 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,22.39,21.19,26.41,27.1,57.9,31.38,Coastal Alluvium,0,0,0
+2023-01-03 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.4,17.75,30.4,51.8,23.83,Deltaic Clay,0,0,0
+2023-01-03 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.51,31.09,27.4,54.3,28.76,Sandy Clay Loam,0,0,0
+2023-01-03 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.11,73.5,28.0,47.0,28.7,Red Sandy Loam,0,0,0
+2023-01-03 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.49,9.5,27.2,55.3,31.39,Alluvial Silty Clay,0,0,0
+2023-01-03 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.79,105.7,30.8,57.3,41.5,Alluvial Loam,0,0,0
+2023-01-03 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.17,50.52,30.5,51.8,30.56,Fine Silt,0,0,0
+2023-01-03 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.04,53.0,29.1,53.1,30.67,Black Cotton Soil,0,0,0
+2023-01-03 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.07,26.41,28.7,57.5,30.04,Coastal Alluvium,0,0,0
+2023-01-03 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.52,17.75,28.8,64.7,22.81,Deltaic Clay,0,0,0
+2023-01-03 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.49,31.09,29.1,59.9,27.53,Sandy Clay Loam,0,0,0
+2023-01-03 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,32.67,68.35,73.5,26.3,69.4,38.93,Red Sandy Loam,0,0,0
+2023-01-03 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.55,9.5,28.7,55.0,30.04,Alluvial Silty Clay,0,0,0
+2023-01-03 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,56.57,101.76,105.7,30.7,71.9,59.58,Alluvial Loam,0,0,0
+2023-01-03 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.25,50.52,34.1,55.6,29.24,Fine Silt,0,0,0
+2023-01-03 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.22,53.0,32.7,51.3,29.33,Black Cotton Soil,0,0,0
+2023-01-03 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.0,26.41,36.1,56.2,28.74,Coastal Alluvium,0,0,0
+2023-01-03 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.46,17.75,35.7,58.0,21.8,Deltaic Clay,0,0,0
+2023-01-03 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.44,31.09,35.5,58.9,26.33,Sandy Clay Loam,0,0,0
+2023-01-03 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.33,73.5,34.9,55.2,37.27,Red Sandy Loam,0,0,0
+2023-01-03 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.57,9.5,34.5,59.0,28.75,Alluvial Silty Clay,0,0,0
+2023-01-03 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.68,105.7,32.6,60.3,57.11,Alluvial Loam,0,0,0
+2023-01-03 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,7.93,46.24,50.52,33.7,61.9,30.76,Fine Silt,0,0,0
+2023-01-03 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,42.99,45.27,53.0,30.5,67.2,43.14,Black Cotton Soil,0,0,0
+2023-01-03 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.07,26.41,34.6,56.3,27.49,Coastal Alluvium,0,0,0
+2023-01-03 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.48,17.75,34.2,52.1,20.81,Deltaic Clay,0,0,0
+2023-01-03 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.47,31.09,34.2,52.9,25.17,Sandy Clay Loam,0,0,0
+2023-01-03 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.12,73.5,34.5,54.5,35.68,Red Sandy Loam,0,0,0
+2023-01-03 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,8.3,5.58,9.5,31.6,57.0,30.41,Alluvial Silty Clay,0,0,0
+2023-01-04 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.63,105.7,28.2,49.7,54.73,Alluvial Loam,0,0,0
+2023-01-04 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.18,50.52,28.9,58.5,29.45,Fine Silt,0,0,0
+2023-01-04 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.25,53.0,29.0,59.3,41.33,Black Cotton Soil,0,0,0
+2023-01-04 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.97,26.41,26.5,46.4,26.29,Coastal Alluvium,0,0,0
+2023-01-04 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.58,17.75,29.5,55.0,19.89,Deltaic Clay,0,0,0
+2023-01-04 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.54,31.09,25.9,54.0,24.09,Sandy Clay Loam,0,0,0
+2023-01-04 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.07,73.5,28.8,53.1,34.16,Red Sandy Loam,0,0,0
+2023-01-04 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.7,9.5,27.6,59.5,29.12,Alluvial Silty Clay,0,0,0
+2023-01-04 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.52,105.7,27.9,53.5,52.46,Alluvial Loam,0,0,0
+2023-01-04 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.24,50.52,28.5,57.5,28.19,Fine Silt,0,0,0
+2023-01-04 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.06,53.0,29.7,54.7,39.59,Black Cotton Soil,0,0,0
+2023-01-04 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.9,26.41,30.6,56.8,25.15,Coastal Alluvium,0,0,0
+2023-01-04 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.44,17.75,31.7,55.3,19.0,Deltaic Clay,0,0,0
+2023-01-04 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.49,31.09,32.5,65.7,23.05,Sandy Clay Loam,0,0,0
+2023-01-04 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.01,73.5,29.0,49.6,32.69,Red Sandy Loam,0,0,0
+2023-01-04 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,61.94,5.86,9.5,25.7,71.6,49.59,Alluvial Silty Clay,0,0,0
+2023-01-04 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.57,105.7,33.3,59.3,50.27,Alluvial Loam,0,0,0
+2023-01-04 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.31,50.52,36.6,60.6,26.96,Fine Silt,0,0,0
+2023-01-04 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.05,53.0,34.7,54.1,37.9,Black Cotton Soil,0,0,0
+2023-01-04 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.06,26.41,33.6,62.0,24.06,Coastal Alluvium,0,0,0
+2023-01-04 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.47,17.75,35.0,52.4,18.13,Deltaic Clay,0,0,0
+2023-01-04 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.49,31.09,33.2,57.4,22.03,Sandy Clay Loam,0,0,0
+2023-01-04 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.96,73.5,34.6,48.6,31.27,Red Sandy Loam,0,0,0
+2023-01-04 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,35.5,5.85,9.5,33.1,59.5,59.94,Alluvial Silty Clay,0,0,0
+2023-01-04 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.47,105.7,33.2,48.9,48.14,Alluvial Loam,0,0,0
+2023-01-04 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,6.28,46.3,50.52,35.1,61.7,27.99,Fine Silt,0,0,0
+2023-01-04 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.02,53.0,36.1,50.0,36.27,Black Cotton Soil,0,0,0
+2023-01-04 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.98,26.41,32.5,53.0,23.0,Coastal Alluvium,0,0,0
+2023-01-04 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.52,17.75,29.9,56.6,17.32,Deltaic Clay,0,0,0
+2023-01-04 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.49,31.09,31.2,56.0,21.06,Sandy Clay Loam,0,0,0
+2023-01-04 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.93,73.5,33.7,47.8,29.9,Red Sandy Loam,0,0,0
+2023-01-04 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.77,9.5,36.0,56.6,57.44,Alluvial Silty Clay,0,0,0
+2023-01-05 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.57,105.7,28.5,50.9,46.12,Alluvial Loam,0,0,0
+2023-01-05 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.26,50.52,27.4,56.4,26.79,Fine Silt,0,0,0
+2023-01-05 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,44.91,53.0,27.8,52.7,34.73,Black Cotton Soil,0,0,0
+2023-01-05 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.03,26.41,27.4,58.8,22.0,Coastal Alluvium,0,0,0
+2023-01-05 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,3.09,13.45,17.75,28.1,53.5,17.62,Deltaic Clay,0,0,0
+2023-01-05 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.51,31.09,28.0,52.2,20.13,Sandy Clay Loam,0,0,0
+2023-01-05 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.97,73.5,27.5,50.2,28.61,Red Sandy Loam,0,0,0
+2023-01-05 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.67,9.5,30.8,53.9,55.05,Alluvial Silty Clay,0,0,0
+2023-01-05 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.48,105.7,30.1,52.8,44.19,Alluvial Loam,0,0,0
+2023-01-05 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.12,50.52,29.9,59.2,25.64,Fine Silt,0,0,0
+2023-01-05 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.07,53.0,27.4,51.8,33.25,Black Cotton Soil,0,0,0
+2023-01-05 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.05,26.41,29.6,54.4,21.03,Coastal Alluvium,0,0,0
+2023-01-05 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.48,17.75,30.4,46.1,16.81,Deltaic Clay,0,0,0
+2023-01-05 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.54,31.09,28.3,59.5,19.25,Sandy Clay Loam,0,0,0
+2023-01-05 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.0,73.5,30.0,51.0,27.37,Red Sandy Loam,0,0,0
+2023-01-05 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,14.02,5.65,9.5,27.9,55.3,57.67,Alluvial Silty Clay,0,0,0
+2023-01-05 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.52,105.7,34.5,62.2,42.33,Alluvial Loam,0,0,0
+2023-01-05 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.16,50.52,35.6,53.2,24.5,Fine Silt,0,0,0
+2023-01-05 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.07,53.0,34.8,60.6,31.83,Black Cotton Soil,0,0,0
+2023-01-05 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,19.71,21.09,26.41,32.8,61.0,27.0,Coastal Alluvium,0,0,0
+2023-01-05 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.46,17.75,35.4,57.4,16.03,Deltaic Clay,0,0,0
+2023-01-05 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.46,31.09,34.7,57.7,18.38,Sandy Clay Loam,0,0,0
+2023-01-05 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.06,73.5,34.5,55.2,26.17,Red Sandy Loam,0,0,0
+2023-01-05 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.63,9.5,35.2,55.3,55.26,Alluvial Silty Clay,0,0,0
+2023-01-05 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.55,105.7,32.1,51.6,40.53,Alluvial Loam,0,0,0
+2023-01-05 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.13,50.52,33.9,56.7,23.43,Fine Silt,0,0,0
+2023-01-05 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,16.78,45.1,53.0,32.4,62.7,36.35,Black Cotton Soil,0,0,0
+2023-01-05 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.08,26.41,31.7,58.4,25.84,Coastal Alluvium,0,0,0
+2023-01-05 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.52,17.75,34.6,57.9,15.3,Deltaic Clay,0,0,0
+2023-01-05 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.41,31.09,31.0,53.0,17.55,Sandy Clay Loam,0,0,0
+2023-01-05 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.0,73.5,33.1,51.4,25.02,Red Sandy Loam,0,0,0
+2023-01-05 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.52,9.5,34.8,48.9,52.93,Alluvial Silty Clay,0,0,0
+2023-01-06 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.53,105.7,27.7,58.8,38.84,Alluvial Loam,0,0,0
+2023-01-06 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.29,50.52,28.2,50.9,22.4,Fine Silt,0,0,0
+2023-01-06 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.18,53.0,26.8,58.3,34.82,Black Cotton Soil,0,0,0
+2023-01-06 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.95,26.41,26.7,52.4,24.72,Coastal Alluvium,0,0,0
+2023-01-06 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.49,17.75,27.9,49.3,15.0,Deltaic Clay,0,0,0
+2023-01-06 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.5,31.09,28.2,63.0,16.78,Sandy Clay Loam,0,0,0
+2023-01-06 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.92,73.5,27.4,59.8,23.94,Red Sandy Loam,0,0,0
+2023-01-06 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.66,9.5,27.1,47.8,50.72,Alluvial Silty Clay,0,0,0
+2023-01-06 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.55,105.7,29.5,54.9,37.19,Alluvial Loam,0,0,0
+2023-01-06 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.21,50.52,27.7,55.4,21.42,Fine Silt,0,0,0
+2023-01-06 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,8.47,45.14,53.0,30.1,60.2,36.31,Black Cotton Soil,0,0,0
+2023-01-06 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.0,26.41,28.7,44.8,23.62,Coastal Alluvium,0,0,0
+2023-01-06 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.57,17.75,29.1,56.2,15.0,Deltaic Clay,0,0,0
+2023-01-06 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.52,31.09,29.5,49.7,16.01,Sandy Clay Loam,0,0,0
+2023-01-06 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.97,73.5,28.8,53.0,22.9,Red Sandy Loam,0,0,0
+2023-01-06 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,22.04,5.6,9.5,28.5,64.4,56.33,Alluvial Silty Clay,0,0,0
+2023-01-06 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.43,105.7,34.6,51.0,35.59,Alluvial Loam,0,0,0
+2023-01-06 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.21,50.52,33.7,57.2,20.47,Fine Silt,0,0,0
+2023-01-06 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.1,53.0,35.0,57.6,34.76,Black Cotton Soil,0,0,0
+2023-01-06 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.07,26.41,33.9,59.4,22.59,Coastal Alluvium,0,0,0
+2023-01-06 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.43,17.75,32.9,55.6,15.0,Deltaic Clay,0,0,0
+2023-01-06 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.5,31.09,36.3,56.0,15.26,Sandy Clay Loam,0,0,0
+2023-01-06 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.06,73.5,34.2,55.5,21.88,Red Sandy Loam,0,0,0
+2023-01-06 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.51,9.5,36.1,49.2,53.96,Alluvial Silty Clay,0,0,0
+2023-01-06 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.48,105.7,34.3,64.8,34.09,Alluvial Loam,0,0,0
+2023-01-06 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,4.0,46.25,50.52,31.1,56.7,20.96,Fine Silt,0,0,0
+2023-01-06 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.09,53.0,33.0,54.7,33.27,Black Cotton Soil,0,0,0
+2023-01-06 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.98,26.41,32.6,57.9,21.59,Coastal Alluvium,0,0,0
+2023-01-06 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.48,17.75,30.8,50.1,15.0,Deltaic Clay,0,0,0
+2023-01-06 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.46,31.09,31.8,57.1,15.0,Sandy Clay Loam,0,0,0
+2023-01-06 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.01,73.5,31.9,58.7,20.92,Red Sandy Loam,0,0,0
+2023-01-06 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.69,9.5,33.6,58.8,51.71,Alluvial Silty Clay,0,0,0
+2023-01-07 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.5,105.7,26.1,55.7,32.65,Alluvial Loam,0,0,0
+2023-01-07 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.22,50.52,28.1,53.1,20.03,Fine Silt,0,0,0
+2023-01-07 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,44.97,53.0,27.6,56.2,31.86,Black Cotton Soil,0,0,0
+2023-01-07 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.06,26.41,28.7,55.6,20.64,Coastal Alluvium,0,0,0
+2023-01-07 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.52,17.75,29.1,48.7,15.0,Deltaic Clay,0,0,0
+2023-01-07 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.56,31.09,26.9,55.7,15.0,Sandy Clay Loam,0,0,0
+2023-01-07 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.99,73.5,26.5,54.5,20.0,Red Sandy Loam,0,0,0
+2023-01-07 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.54,9.5,27.1,55.3,49.56,Alluvial Silty Clay,0,0,0
+2023-01-07 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.46,105.7,27.9,56.3,31.26,Alluvial Loam,0,0,0
+2023-01-07 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.23,50.52,31.4,56.0,19.14,Fine Silt,0,0,0
+2023-01-07 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.0,53.0,27.4,54.8,30.5,Black Cotton Soil,0,0,0
+2023-01-07 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.93,26.41,28.6,56.6,19.73,Coastal Alluvium,0,0,0
+2023-01-07 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.56,17.75,27.7,56.7,15.0,Deltaic Clay,0,0,0
+2023-01-07 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.43,31.09,28.8,54.6,15.0,Sandy Clay Loam,0,0,0
+2023-01-07 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.07,73.5,28.5,56.3,19.12,Red Sandy Loam,0,0,0
+2023-01-07 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.37,9.5,27.8,48.9,47.48,Alluvial Silty Clay,0,0,0
+2023-01-07 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.55,105.7,35.5,56.9,29.91,Alluvial Loam,0,0,0
+2023-01-07 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.26,50.52,34.1,54.7,18.27,Fine Silt,0,0,0
+2023-01-07 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.08,53.0,33.6,54.1,29.18,Black Cotton Soil,0,0,0
+2023-01-07 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.99,26.41,33.8,56.2,18.85,Coastal Alluvium,0,0,0
+2023-01-07 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,9.79,13.66,17.75,35.1,56.5,17.72,Deltaic Clay,0,0,0
+2023-01-07 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.59,31.09,35.2,55.9,15.0,Sandy Clay Loam,0,0,0
+2023-01-07 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.87,73.5,34.0,51.6,18.24,Red Sandy Loam,0,0,0
+2023-01-07 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.49,9.5,33.9,55.5,45.48,Alluvial Silty Clay,0,0,0
+2023-01-07 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.48,105.7,31.0,56.6,28.62,Alluvial Loam,0,0,0
+2023-01-07 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.18,50.52,33.9,48.8,17.42,Fine Silt,0,0,0
+2023-01-07 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,44.97,53.0,34.9,54.2,27.9,Black Cotton Soil,0,0,0
+2023-01-07 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.08,26.41,32.9,57.1,18.0,Coastal Alluvium,0,0,0
+2023-01-07 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,59.16,13.84,17.75,30.3,72.5,37.67,Deltaic Clay,0,0,0
+2023-01-07 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.59,31.09,33.8,51.4,15.0,Sandy Clay Loam,0,0,0
+2023-01-07 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.11,73.5,33.3,51.4,17.4,Red Sandy Loam,0,0,0
+2023-01-07 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.52,9.5,32.6,53.4,43.56,Alluvial Silty Clay,0,0,0
+2023-01-08 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.47,105.7,26.5,62.5,27.41,Alluvial Loam,0,0,0
+2023-01-08 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.22,50.52,25.6,60.6,16.66,Fine Silt,0,0,0
+2023-01-08 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.07,53.0,25.2,59.5,26.72,Black Cotton Soil,0,0,0
+2023-01-08 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.09,26.41,26.2,55.3,17.2,Coastal Alluvium,0,0,0
+2023-01-08 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.62,17.75,28.1,49.0,36.06,Deltaic Clay,0,0,0
+2023-01-08 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.51,31.09,27.7,54.0,15.0,Sandy Clay Loam,0,0,0
+2023-01-08 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.12,73.5,28.0,55.9,16.63,Red Sandy Loam,0,0,0
+2023-01-08 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.54,9.5,29.2,53.2,41.73,Alluvial Silty Clay,0,0,0
+2023-01-08 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,5.18,101.56,105.7,27.5,62.5,28.06,Alluvial Loam,0,0,0
+2023-01-08 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.23,50.52,28.7,56.7,15.91,Fine Silt,0,0,0
+2023-01-08 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.01,53.0,28.3,53.1,25.56,Black Cotton Soil,0,0,0
+2023-01-08 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.05,26.41,28.6,54.7,16.43,Coastal Alluvium,0,0,0
+2023-01-08 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.59,17.75,29.7,58.1,34.54,Deltaic Clay,0,0,0
+2023-01-08 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,16.81,24.54,31.09,28.0,64.3,20.22,Sandy Clay Loam,0,0,0
+2023-01-08 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,14.78,68.1,73.5,27.0,58.9,21.06,Red Sandy Loam,0,0,0
+2023-01-08 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.52,9.5,30.5,59.8,39.98,Alluvial Silty Clay,0,0,0
+2023-01-08 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.46,105.7,32.2,51.7,26.83,Alluvial Loam,0,0,0
+2023-01-08 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.19,50.52,34.3,48.1,15.15,Fine Silt,0,0,0
+2023-01-08 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,44.95,53.0,32.3,56.8,24.45,Black Cotton Soil,0,0,0
+2023-01-08 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.97,26.41,33.5,56.6,15.67,Coastal Alluvium,0,0,0
+2023-01-08 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.5,17.75,33.9,59.8,33.07,Deltaic Clay,0,0,0
+2023-01-08 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.53,31.09,31.9,51.1,19.3,Sandy Clay Loam,0,0,0
+2023-01-08 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,1.04,68.05,73.5,33.6,55.1,20.48,Red Sandy Loam,0,0,0
+2023-01-08 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.48,9.5,33.0,57.4,38.28,Alluvial Silty Clay,0,0,0
+2023-01-08 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.47,105.7,32.4,62.1,25.68,Alluvial Loam,0,0,0
+2023-01-08 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.16,50.52,29.1,50.8,15.0,Fine Silt,0,0,0
+2023-01-08 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,19.49,45.11,53.0,34.1,56.3,30.19,Black Cotton Soil,0,0,0
+2023-01-08 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.04,26.41,31.0,56.3,15.0,Coastal Alluvium,0,0,0
+2023-01-08 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.55,17.75,32.2,48.9,31.63,Deltaic Clay,0,0,0
+2023-01-08 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.52,31.09,33.5,55.8,18.43,Sandy Clay Loam,0,0,0
+2023-01-08 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.99,73.5,32.5,55.7,19.57,Red Sandy Loam,0,0,0
+2023-01-08 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.54,9.5,34.5,53.7,36.65,Alluvial Silty Clay,0,0,0
+2023-01-09 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,11.91,101.56,105.7,27.4,55.5,28.74,Alluvial Loam,0,0,0
+2023-01-09 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,17.46,46.28,50.52,27.4,60.8,20.44,Fine Silt,0,0,0
+2023-01-09 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.06,53.0,29.8,52.1,28.89,Black Cotton Soil,0,0,0
+2023-01-09 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.96,26.41,25.8,52.9,15.0,Coastal Alluvium,0,0,0
+2023-01-09 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,4.31,13.43,17.75,28.2,49.4,31.78,Deltaic Clay,0,0,0
+2023-01-09 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.57,31.09,28.1,59.5,17.62,Sandy Clay Loam,0,0,0
+2023-01-09 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.03,73.5,26.4,55.5,18.7,Red Sandy Loam,0,0,0
+2023-01-09 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.55,9.5,28.5,56.2,35.1,Alluvial Silty Clay,0,0,0
+2023-01-09 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.59,105.7,28.7,56.1,27.5,Alluvial Loam,0,0,0
+2023-01-09 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.2,50.52,29.1,57.5,19.54,Fine Silt,0,0,0
+2023-01-09 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.05,53.0,31.8,50.9,27.63,Black Cotton Soil,0,0,0
+2023-01-09 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.02,26.41,27.1,58.5,15.0,Coastal Alluvium,0,0,0
+2023-01-09 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.5,17.75,29.0,57.4,30.43,Deltaic Clay,0,0,0
+2023-01-09 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.53,31.09,28.8,58.3,16.84,Sandy Clay Loam,0,0,0
+2023-01-09 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.05,73.5,30.5,51.8,17.86,Red Sandy Loam,0,0,0
+2023-01-09 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.57,9.5,30.0,54.8,33.6,Alluvial Silty Clay,0,0,0
+2023-01-09 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.52,105.7,35.0,49.9,26.29,Alluvial Loam,0,0,0
+2023-01-09 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.24,50.52,34.5,55.9,18.66,Fine Silt,0,0,0
+2023-01-09 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,13.08,45.01,53.0,31.5,53.1,31.0,Black Cotton Soil,0,0,0
+2023-01-09 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.0,26.41,35.0,53.8,15.0,Coastal Alluvium,0,0,0
+2023-01-09 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.44,17.75,35.2,57.4,29.11,Deltaic Clay,0,0,0
+2023-01-09 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.5,31.09,32.7,55.1,16.06,Sandy Clay Loam,0,0,0
+2023-01-09 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.98,73.5,33.1,66.2,17.07,Red Sandy Loam,0,0,0
+2023-01-09 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.5,9.5,37.0,52.7,32.14,Alluvial Silty Clay,0,0,0
+2023-01-09 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.42,105.7,34.0,58.6,25.14,Alluvial Loam,0,0,0
+2023-01-09 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,3.56,46.21,50.52,31.0,54.4,19.06,Fine Silt,0,0,0
+2023-01-09 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.14,53.0,32.0,50.8,29.66,Black Cotton Soil,0,0,0
+2023-01-09 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.96,26.41,32.5,53.5,15.0,Coastal Alluvium,0,0,0
+2023-01-09 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.48,17.75,32.6,59.7,27.86,Deltaic Clay,0,0,0
+2023-01-09 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.5,31.09,34.4,52.8,15.31,Sandy Clay Loam,0,0,0
+2023-01-09 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.08,73.5,33.2,57.7,16.29,Red Sandy Loam,0,0,0
+2023-01-09 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.53,9.5,32.8,52.2,30.75,Alluvial Silty Clay,0,0,0
+2023-01-10 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.53,105.7,26.5,53.9,24.06,Alluvial Loam,0,0,0
+2023-01-10 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.32,50.52,28.4,58.2,18.22,Fine Silt,0,0,0
+2023-01-10 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,44.92,53.0,26.4,54.8,28.39,Black Cotton Soil,0,0,0
+2023-01-10 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.02,26.41,26.9,56.5,15.0,Coastal Alluvium,0,0,0
+2023-01-10 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.55,17.75,26.7,59.5,26.67,Deltaic Clay,0,0,0
+2023-01-10 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,16.31,24.58,31.09,26.6,61.6,20.34,Sandy Clay Loam,0,0,0
+2023-01-10 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.93,73.5,29.9,58.8,15.56,Red Sandy Loam,0,0,0
+2023-01-10 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.56,9.5,25.9,60.9,29.45,Alluvial Silty Clay,0,0,0
+2023-01-10 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.47,105.7,31.6,51.0,22.99,Alluvial Loam,0,0,0
+2023-01-10 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.2,50.52,28.6,56.3,17.41,Fine Silt,0,0,0
+2023-01-10 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,44.98,53.0,31.1,56.6,27.17,Black Cotton Soil,0,0,0
+2023-01-10 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.06,26.41,30.3,55.0,15.0,Coastal Alluvium,0,0,0
+2023-01-10 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.53,17.75,28.1,51.7,25.52,Deltaic Clay,0,0,0
+2023-01-10 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.47,31.09,26.4,61.0,19.46,Sandy Clay Loam,0,0,0
+2023-01-10 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.05,73.5,28.0,53.1,15.0,Red Sandy Loam,0,0,0
+2023-01-10 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.48,9.5,29.9,57.2,28.19,Alluvial Silty Clay,0,0,0
+2023-01-10 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.56,105.7,33.5,59.2,21.98,Alluvial Loam,0,0,0
+2023-01-10 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.21,50.52,35.7,61.8,16.62,Fine Silt,0,0,0
+2023-01-10 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.02,53.0,35.0,54.5,25.97,Black Cotton Soil,0,0,0
+2023-01-10 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.96,26.41,36.3,56.1,15.0,Coastal Alluvium,0,0,0
+2023-01-10 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.47,17.75,34.3,55.9,24.39,Deltaic Clay,0,0,0
+2023-01-10 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.55,31.09,33.9,58.1,18.59,Sandy Clay Loam,0,0,0
+2023-01-10 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.95,73.5,33.8,58.6,15.0,Red Sandy Loam,0,0,0
+2023-01-10 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.52,9.5,33.0,59.4,26.97,Alluvial Silty Clay,0,0,0
+2023-01-10 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.48,105.7,32.2,60.0,21.01,Alluvial Loam,0,0,0
+2023-01-10 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.21,50.52,32.2,51.7,15.85,Fine Silt,0,0,0
+2023-01-10 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.03,53.0,34.4,51.3,24.82,Black Cotton Soil,0,0,0
+2023-01-10 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.04,26.41,31.2,57.8,15.0,Coastal Alluvium,0,0,0
+2023-01-10 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.46,17.75,30.4,52.8,23.32,Deltaic Clay,0,0,0
+2023-01-10 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.58,31.09,32.7,58.9,17.75,Sandy Clay Loam,0,0,0
+2023-01-10 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.12,73.5,31.7,57.5,15.0,Red Sandy Loam,0,0,0
+2023-01-10 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,18.98,5.51,9.5,30.5,60.1,32.46,Alluvial Silty Clay,0,0,0
+2023-01-11 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.56,105.7,26.0,60.1,20.1,Alluvial Loam,0,0,0
+2023-01-11 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.05,50.52,26.4,49.5,15.13,Fine Silt,0,0,0
+2023-01-11 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,44.98,53.0,28.0,52.2,23.74,Black Cotton Soil,0,0,0
+2023-01-11 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,29.99,21.05,26.41,26.0,57.0,24.82,Coastal Alluvium,0,0,0
+2023-01-11 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.45,17.75,27.6,56.2,22.31,Deltaic Clay,0,0,0
+2023-01-11 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.44,31.09,25.7,52.6,16.96,Sandy Clay Loam,0,0,0
+2023-01-11 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.97,73.5,28.0,51.5,15.0,Red Sandy Loam,0,0,0
+2023-01-11 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.58,9.5,27.4,53.0,31.07,Alluvial Silty Clay,0,0,0
+2023-01-11 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.51,105.7,29.0,49.7,19.2,Alluvial Loam,0,0,0
+2023-01-11 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.3,50.52,29.4,56.0,15.0,Fine Silt,0,0,0
+2023-01-11 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.03,53.0,27.9,57.4,22.71,Black Cotton Soil,0,0,0
+2023-01-11 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.01,26.41,29.0,63.4,23.76,Coastal Alluvium,0,0,0
+2023-01-11 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.55,17.75,29.4,55.4,21.33,Deltaic Clay,0,0,0
+2023-01-11 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.54,31.09,26.7,57.4,16.21,Sandy Clay Loam,0,0,0
+2023-01-11 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,1.13,67.99,73.5,28.5,58.6,15.0,Red Sandy Loam,0,0,0
+2023-01-11 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.51,9.5,30.6,51.8,29.73,Alluvial Silty Clay,0,0,0
+2023-01-11 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,18.77,101.51,105.7,32.5,65.2,24.93,Alluvial Loam,0,0,0
+2023-01-11 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.25,50.52,35.0,47.4,15.0,Fine Silt,0,0,0
+2023-01-11 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.08,53.0,36.5,54.9,21.69,Black Cotton Soil,0,0,0
+2023-01-11 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.0,26.41,33.3,57.7,22.71,Coastal Alluvium,0,0,0
+2023-01-11 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.48,17.75,34.3,59.1,20.38,Deltaic Clay,0,0,0
+2023-01-11 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.45,31.09,33.7,46.9,15.44,Sandy Clay Loam,0,0,0
+2023-01-11 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.95,73.5,34.8,60.9,15.0,Red Sandy Loam,0,0,0
+2023-01-11 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.62,9.5,31.5,54.9,28.45,Alluvial Silty Clay,0,0,0
+2023-01-11 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.44,105.7,32.2,53.9,23.83,Alluvial Loam,0,0,0
+2023-01-11 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.28,50.52,31.6,60.7,15.0,Fine Silt,0,0,0
+2023-01-11 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,10.06,45.03,53.0,31.2,53.5,24.25,Black Cotton Soil,0,0,0
+2023-01-11 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.04,26.41,34.1,57.6,21.71,Coastal Alluvium,0,0,0
+2023-01-11 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.46,17.75,33.8,52.7,19.46,Deltaic Clay,0,0,0
+2023-01-11 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,11.21,24.56,31.09,33.6,56.9,18.65,Sandy Clay Loam,0,0,0
+2023-01-11 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.01,73.5,32.1,58.7,15.0,Red Sandy Loam,0,0,0
+2023-01-11 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.48,9.5,33.3,57.7,27.22,Alluvial Silty Clay,0,0,0
+2023-01-12 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.48,105.7,26.5,62.2,22.81,Alluvial Loam,0,0,0
+2023-01-12 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.23,50.52,26.9,57.4,15.0,Fine Silt,0,0,0
+2023-01-12 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.18,53.0,26.7,54.0,23.2,Black Cotton Soil,0,0,0
+2023-01-12 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.04,26.41,25.6,57.3,20.77,Coastal Alluvium,0,0,0
+2023-01-12 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.46,17.75,27.3,51.1,18.59,Deltaic Clay,0,0,0
+2023-01-12 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.54,31.09,27.6,53.9,17.82,Sandy Clay Loam,0,0,0
+2023-01-12 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.03,73.5,27.4,54.1,15.0,Red Sandy Loam,0,0,0
+2023-01-12 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,19.29,5.61,9.5,26.0,64.2,32.82,Alluvial Silty Clay,0,0,0
+2023-01-12 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.52,105.7,28.0,57.2,21.82,Alluvial Loam,0,0,0
+2023-01-12 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.31,50.52,28.3,54.5,15.0,Fine Silt,0,0,0
+2023-01-12 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,37.55,45.32,53.0,25.7,65.8,35.35,Black Cotton Soil,0,0,0
+2023-01-12 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.91,26.41,30.3,56.4,19.85,Coastal Alluvium,0,0,0
+2023-01-12 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.54,17.75,26.9,56.1,17.77,Deltaic Clay,0,0,0
+2023-01-12 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.56,31.09,29.9,53.8,17.01,Sandy Clay Loam,0,0,0
+2023-01-12 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.01,73.5,29.4,61.5,15.0,Red Sandy Loam,0,0,0
+2023-01-12 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.63,9.5,28.0,49.9,31.41,Alluvial Silty Clay,0,0,0
+2023-01-12 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.51,105.7,33.9,55.9,20.85,Alluvial Loam,0,0,0
+2023-01-12 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,43.85,46.34,50.52,32.4,65.9,29.67,Fine Silt,0,0,0
+2023-01-12 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.19,53.0,33.2,55.7,33.84,Black Cotton Soil,0,0,0
+2023-01-12 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.01,26.41,34.4,59.3,18.96,Coastal Alluvium,0,0,0
+2023-01-12 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.51,17.75,34.7,57.2,16.96,Deltaic Clay,0,0,0
+2023-01-12 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.59,31.09,34.9,58.6,16.24,Sandy Clay Loam,0,0,0
+2023-01-12 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.99,73.5,34.2,54.2,15.0,Red Sandy Loam,0,0,0
+2023-01-12 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.42,9.5,36.0,52.8,30.04,Alluvial Silty Clay,0,0,0
+2023-01-12 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.53,105.7,31.7,55.0,19.92,Alluvial Loam,0,0,0
+2023-01-12 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.32,50.52,31.5,54.7,28.39,Fine Silt,0,0,0
+2023-01-12 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.01,53.0,34.8,48.5,32.37,Black Cotton Soil,0,0,0
+2023-01-12 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.0,26.41,31.7,52.8,18.1,Coastal Alluvium,0,0,0
+2023-01-12 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.4,17.75,34.4,55.2,16.18,Deltaic Clay,0,0,0
+2023-01-12 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.51,31.09,33.9,56.8,15.49,Sandy Clay Loam,0,0,0
+2023-01-12 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.03,73.5,32.3,56.8,15.0,Red Sandy Loam,0,0,0
+2023-01-12 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,12.08,5.58,9.5,31.6,60.3,32.98,Alluvial Silty Clay,0,0,0
+2023-01-13 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.56,105.7,26.2,55.0,19.04,Alluvial Loam,0,0,0
+2023-01-13 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.3,50.52,23.5,57.0,27.19,Fine Silt,0,0,0
+2023-01-13 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.02,53.0,26.7,52.6,30.99,Black Cotton Soil,0,0,0
+2023-01-13 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.06,26.41,27.4,51.8,17.29,Coastal Alluvium,0,0,0
+2023-01-13 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.55,17.75,26.0,58.1,15.46,Deltaic Clay,0,0,0
+2023-01-13 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.4,31.09,26.4,54.8,15.0,Sandy Clay Loam,0,0,0
+2023-01-13 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.94,73.5,29.4,59.8,15.0,Red Sandy Loam,0,0,0
+2023-01-13 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.46,9.5,26.7,53.1,31.58,Alluvial Silty Clay,0,0,0
+2023-01-13 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.5,105.7,29.4,52.6,18.19,Alluvial Loam,0,0,0
+2023-01-13 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.23,50.52,28.9,54.5,26.01,Fine Silt,0,0,0
+2023-01-13 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.04,53.0,28.6,63.4,29.68,Black Cotton Soil,0,0,0
+2023-01-13 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.92,26.41,30.4,55.2,16.51,Coastal Alluvium,0,0,0
+2023-01-13 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.42,17.75,29.8,54.1,15.0,Deltaic Clay,0,0,0
+2023-01-13 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.47,31.09,28.2,53.2,15.0,Sandy Clay Loam,0,0,0
+2023-01-13 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.92,73.5,29.2,53.0,15.0,Red Sandy Loam,0,0,0
+2023-01-13 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.57,9.5,27.0,56.8,30.24,Alluvial Silty Clay,0,0,0
+2023-01-13 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.5,105.7,33.2,51.3,17.35,Alluvial Loam,0,0,0
+2023-01-13 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.22,50.52,32.6,54.4,24.87,Fine Silt,0,0,0
+2023-01-13 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,7.4,45.07,53.0,34.5,55.8,30.98,Black Cotton Soil,0,0,0
+2023-01-13 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.04,26.41,34.7,57.0,15.75,Coastal Alluvium,0,0,0
+2023-01-13 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.54,17.75,34.2,55.4,15.0,Deltaic Clay,0,0,0
+2023-01-13 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.57,31.09,33.8,59.1,15.0,Sandy Clay Loam,0,0,0
+2023-01-13 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.01,73.5,33.4,51.2,15.0,Red Sandy Loam,0,0,0
+2023-01-13 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.49,9.5,34.6,59.1,28.94,Alluvial Silty Clay,0,0,0
+2023-01-13 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.56,105.7,32.6,53.7,16.56,Alluvial Loam,0,0,0
+2023-01-13 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.37,50.52,33.0,56.8,23.78,Fine Silt,0,0,0
+2023-01-13 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,44.97,53.0,33.4,53.6,29.64,Black Cotton Soil,0,0,0
+2023-01-13 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.96,26.41,29.6,61.2,15.04,Coastal Alluvium,0,0,0
+2023-01-13 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.47,17.75,34.2,54.8,15.0,Deltaic Clay,0,0,0
+2023-01-13 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.46,31.09,33.4,56.7,15.0,Sandy Clay Loam,0,0,0
+2023-01-13 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.02,73.5,32.9,58.9,15.0,Red Sandy Loam,0,0,0
+2023-01-13 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.54,9.5,31.2,55.1,27.68,Alluvial Silty Clay,0,0,0
+2023-01-14 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.51,105.7,25.5,59.2,15.83,Alluvial Loam,0,0,0
+2023-01-14 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.13,50.52,25.9,51.1,22.75,Fine Silt,0,0,0
+2023-01-14 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.02,53.0,27.0,57.1,28.38,Black Cotton Soil,0,0,0
+2023-01-14 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.12,26.41,25.5,54.2,15.0,Coastal Alluvium,0,0,0
+2023-01-14 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,3.91,13.58,17.75,24.6,59.7,15.7,Deltaic Clay,0,0,0
+2023-01-14 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.47,31.09,29.6,55.2,15.0,Sandy Clay Loam,0,0,0
+2023-01-14 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.97,73.5,25.5,52.1,15.0,Red Sandy Loam,0,0,0
+2023-01-14 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.45,9.5,26.3,60.1,26.51,Alluvial Silty Clay,0,0,0
+2023-01-14 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.45,105.7,27.5,50.1,15.1,Alluvial Loam,0,0,0
+2023-01-14 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.16,50.52,29.2,55.9,21.75,Fine Silt,0,0,0
+2023-01-14 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.02,53.0,27.2,55.5,27.16,Black Cotton Soil,0,0,0
+2023-01-14 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.03,26.41,27.5,52.8,15.0,Coastal Alluvium,0,0,0
+2023-01-14 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.57,17.75,30.0,54.6,15.0,Deltaic Clay,0,0,0
+2023-01-14 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.52,31.09,29.3,52.5,15.0,Sandy Clay Loam,0,0,0
+2023-01-14 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.99,73.5,26.8,54.1,15.0,Red Sandy Loam,0,0,0
+2023-01-14 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.47,9.5,25.7,60.6,25.38,Alluvial Silty Clay,0,0,0
+2023-01-14 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.47,105.7,32.0,59.7,15.0,Alluvial Loam,0,0,0
+2023-01-14 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.21,50.52,33.4,56.9,20.79,Fine Silt,0,0,0
+2023-01-14 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,44.98,53.0,34.1,48.6,25.96,Black Cotton Soil,0,0,0
+2023-01-14 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,13.83,21.06,26.41,33.1,55.8,19.14,Coastal Alluvium,0,0,0
+2023-01-14 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.53,17.75,33.5,52.6,15.0,Deltaic Clay,0,0,0
+2023-01-14 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.53,31.09,33.2,46.7,15.0,Sandy Clay Loam,0,0,0
+2023-01-14 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.03,73.5,33.7,54.8,15.0,Red Sandy Loam,0,0,0
+2023-01-14 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.46,9.5,33.4,59.2,24.27,Alluvial Silty Clay,0,0,0
+2023-01-14 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.39,105.7,34.3,55.5,15.0,Alluvial Loam,0,0,0
+2023-01-14 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.18,50.52,31.4,54.0,19.86,Fine Silt,0,0,0
+2023-01-14 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.05,53.0,34.3,49.9,24.8,Black Cotton Soil,0,0,0
+2023-01-14 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.01,26.41,33.5,60.8,18.29,Coastal Alluvium,0,0,0
+2023-01-14 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.46,17.75,30.8,55.2,15.0,Deltaic Clay,0,0,0
+2023-01-14 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.53,31.09,31.4,56.5,15.0,Sandy Clay Loam,0,0,0
+2023-01-14 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.01,73.5,29.4,49.0,15.0,Red Sandy Loam,0,0,0
+2023-01-14 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.59,9.5,34.2,58.9,23.21,Alluvial Silty Clay,0,0,0
+2023-01-15 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.46,105.7,28.1,57.7,15.0,Alluvial Loam,0,0,0
+2023-01-15 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.23,50.52,25.2,53.4,18.99,Fine Silt,0,0,0
+2023-01-15 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,44.95,53.0,26.1,57.3,23.74,Black Cotton Soil,0,0,0
+2023-01-15 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.08,26.41,25.6,54.4,17.48,Coastal Alluvium,0,0,0
+2023-01-15 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.54,17.75,29.2,50.6,15.0,Deltaic Clay,0,0,0
+2023-01-15 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.48,31.09,25.7,59.6,15.0,Sandy Clay Loam,0,0,0
+2023-01-15 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.08,73.5,25.8,53.2,15.0,Red Sandy Loam,0,0,0
+2023-01-15 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.46,9.5,29.1,57.7,22.2,Alluvial Silty Clay,0,0,0
+2023-01-15 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.44,105.7,28.6,57.9,15.0,Alluvial Loam,0,0,0
+2023-01-15 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.18,50.52,29.5,57.5,18.14,Fine Silt,0,0,0
+2023-01-15 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,44.9,53.0,27.4,52.9,22.7,Black Cotton Soil,0,0,0
+2023-01-15 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.03,26.41,29.5,54.4,16.69,Coastal Alluvium,0,0,0
+2023-01-15 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.45,17.75,30.4,55.9,15.0,Deltaic Clay,0,0,0
+2023-01-15 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.43,31.09,28.4,61.3,15.0,Sandy Clay Loam,0,0,0
+2023-01-15 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.92,73.5,29.0,53.5,15.0,Red Sandy Loam,0,0,0
+2023-01-15 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.46,9.5,27.4,55.9,21.23,Alluvial Silty Clay,0,0,0
+2023-01-15 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,17.76,101.56,105.7,35.1,62.7,20.53,Alluvial Loam,0,0,0
+2023-01-15 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.25,50.52,33.2,56.3,17.32,Fine Silt,0,0,0
+2023-01-15 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.06,53.0,33.7,54.9,21.69,Black Cotton Soil,0,0,0
+2023-01-15 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.1,26.41,34.0,54.7,15.92,Coastal Alluvium,0,0,0
+2023-01-15 12:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.45,17.75,34.4,59.4,15.0,Deltaic Clay,0,0,0
+2023-01-15 12:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.49,31.09,31.4,51.5,15.0,Sandy Clay Loam,0,0,0
+2023-01-15 12:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.02,73.5,33.1,54.9,15.0,Red Sandy Loam,0,0,0
+2023-01-15 12:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.53,9.5,34.0,54.8,20.28,Alluvial Silty Clay,0,0,0
+2023-01-15 18:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.59,105.7,32.9,55.1,19.61,Alluvial Loam,0,0,0
+2023-01-15 18:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.22,50.52,32.3,57.8,16.54,Fine Silt,0,0,0
+2023-01-15 18:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,44.9,53.0,32.5,54.0,20.73,Black Cotton Soil,0,0,0
+2023-01-15 18:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,20.89,26.41,31.1,60.1,15.2,Coastal Alluvium,0,0,0
+2023-01-15 18:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.47,17.75,32.6,53.7,15.0,Deltaic Clay,0,0,0
+2023-01-15 18:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.52,31.09,32.2,54.2,15.0,Sandy Clay Loam,0,0,0
+2023-01-15 18:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,8.61,68.1,73.5,33.1,55.3,17.31,Red Sandy Loam,0,0,0
+2023-01-15 18:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.65,9.5,31.0,57.7,19.38,Alluvial Silty Clay,0,0,0
+2023-01-16 00:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.46,105.7,26.2,55.2,18.75,Alluvial Loam,0,0,0
+2023-01-16 00:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.16,50.52,26.4,58.0,15.8,Fine Silt,0,0,0
+2023-01-16 00:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.09,53.0,26.6,59.0,19.82,Black Cotton Soil,0,0,0
+2023-01-16 00:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.02,26.41,26.0,53.6,15.0,Coastal Alluvium,0,0,0
+2023-01-16 00:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.57,17.75,25.9,52.5,15.0,Deltaic Clay,0,0,0
+2023-01-16 00:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.48,31.09,26.9,52.9,15.0,Sandy Clay Loam,0,0,0
+2023-01-16 00:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,68.01,73.5,24.6,47.5,16.54,Red Sandy Loam,0,0,0
+2023-01-16 00:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,0.0,5.57,9.5,25.8,60.5,18.54,Alluvial Silty Clay,0,0,0
+2023-01-16 06:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.46,105.7,28.3,58.1,17.92,Alluvial Loam,0,0,0
+2023-01-16 06:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.28,50.52,28.2,49.2,15.07,Fine Silt,0,0,0
+2023-01-16 06:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,27.33,45.14,53.0,25.3,60.7,28.53,Black Cotton Soil,0,0,0
+2023-01-16 06:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.08,26.41,28.7,54.2,15.0,Coastal Alluvium,0,0,0
+2023-01-16 06:00:00,LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,17.0,0.9,0.0,13.43,17.75,28.1,54.8,15.0,Deltaic Clay,0,0,0
+2023-01-16 06:00:00,LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,32.0,2.1,0.0,24.49,31.09,28.1,61.7,15.0,Sandy Clay Loam,0,0,0
+2023-01-16 06:00:00,LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,72.0,0.7,0.0,67.98,73.5,27.8,62.0,15.8,Red Sandy Loam,0,0,0
+2023-01-16 06:00:00,LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,13.0,0.6,55.97,5.6,9.5,24.3,71.0,37.34,Alluvial Silty Clay,0,0,0
+2023-01-16 12:00:00,LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,108.0,1.2,0.0,101.55,105.7,34.9,51.4,17.09,Alluvial Loam,0,0,0
+2023-01-16 12:00:00,LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,53.0,0.8,0.0,46.21,50.52,32.0,53.1,15.0,Fine Silt,0,0,0
+2023-01-16 12:00:00,LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,48.0,1.5,0.0,45.16,53.0,34.2,54.7,27.29,Black Cotton Soil,0,0,0
+2023-01-16 12:00:00,LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,26.0,1.1,0.0,21.08,26.41,32.8,60.5,15.0,Coastal Alluvium,0,0,0

@@ -1,0 +1,9 @@
+location_id,station_name,river_basin,state,latitude,longitude,total_observations,total_flood_events,flood_frequency_pct,avg_rainfall_mm,max_rainfall_mm,max_river_level_m,river_danger_level_m,times_danger_exceeded
+LOC_01,Dibrugarh Station,Brahmaputra,Assam,27.4728,94.912,2924,132,4.51,17.31,265.69,107.98,105.7,41
+LOC_02,Patna Gauge Station,Ganga,Bihar,25.5941,85.1376,2924,107,3.66,14.69,202.92,52.85,50.52,54
+LOC_03,Bhadrachalam Station,Godavari,Telangana,17.6688,80.8936,2924,100,3.42,14.95,209.78,57.43,53.0,30
+LOC_04,Naraj Station,Mahanadi,Odisha,20.4632,85.7621,2924,108,3.69,15.9,249.42,29.4,26.41,23
+LOC_05,Prakasam Barrage,Krishna,Andhra Pradesh,16.5062,80.648,2924,59,2.02,11.11,256.12,20.08,17.75,23
+LOC_06,Garudeshwar Station,Narmada,Gujarat,21.8797,73.6657,2924,85,2.91,13.15,263.86,34.67,31.09,37
+LOC_07,Grand Anicut,Cauvery,Tamil Nadu,10.8305,78.8188,2924,76,2.6,9.32,120.1,76.48,73.5,76
+LOC_08,Surat Hope Bridge,Tapi,Gujarat,21.1702,72.8311,2924,51,1.74,10.31,233.58,11.81,9.5,23

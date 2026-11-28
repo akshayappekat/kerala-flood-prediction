@@ -1,0 +1,20 @@
+# Core Data Processing & Machine Learning
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+scipy>=1.13.0
+
+# Backend API & Server
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.8.0
+python-multipart>=0.0.9
+
+# Visualization & Reporting
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+# Testing
+pytest>=8.0.0
+httpx>=0.27.0

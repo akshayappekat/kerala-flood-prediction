@@ -1,0 +1,9 @@
+{
+    "low_risk_upper": 0.2,
+    "moderate_risk_upper": 0.4,
+    "high_risk_upper": 0.7,
+    "very_high_risk_lower": 0.7,
+    "warning_alert_threshold": 0.4,
+    "severe_alert_threshold": 0.7,
+    "forecast_horizon_hours": 24
+}

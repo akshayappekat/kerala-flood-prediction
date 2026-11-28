@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerala Flood Prediction System | Big Data & Machine Learning</title>
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- Top Header -->
+    <header class="app-header">
+        <div class="header-container">
+            <div class="brand">
+                <div class="brand-icon">
+                    <i data-lucide="cloud-rain"></i>
+                </div>
+                <div class="brand-text">
+                    <h1>Kerala Flood <span>Analytics</span></h1>
+                    <p class="subtitle">Big Data Analytics (Apache Hadoop / Hive) & Machine Learning Classification</p>
+                </div>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav class="nav-links">
+                <a href="#overview" class="nav-item active" data-tab="overview"><i data-lucide="layout-dashboard"></i> Overview</a>
+                <a href="#rainfall" class="nav-item" data-tab="rainfall"><i data-lucide="line-chart"></i> Rainfall Trends</a>
+                <a href="#floods" class="nav-item" data-tab="floods"><i data-lucide="pie-chart"></i> Flood Analysis</a>
+                <a href="#prediction" class="nav-item" data-tab="prediction"><i data-lucide="activity"></i> Predictor</a>
+                <a href="#performance" class="nav-item" data-tab="performance"><i data-lucide="shield-check"></i> Model Evaluation</a>
+                <a href="#bigdata" class="nav-item" data-tab="bigdata"><i data-lucide="database"></i> Hadoop & Hive</a>
+            </nav>
+
+            <!-- Status Indicator -->
+            <div class="status-group">
+                <div class="system-status-pill" id="system-status-pill">
+                    <span class="status-dot pulsing"></span>
+                    <span id="engine-status-text">Connecting to API...</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Academic Disclaimer Banner -->
+    <div class="disclaimer-banner">
+        <div class="banner-inner">
+            <i data-lucide="info"></i>
+            <span><strong>Academic Decision Support System:</strong> This system performs historical annual flood-category classification based on rainfall patterns in Kerala (1901–2018). It is an academic project and does not provide short-term 24-hour flood early warnings or replace official disaster authorities (IMD/CWC/SDMA).</span>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="main-container">
+
+        <!-- ================================================================= -->
+        <!-- TAB 1: OVERVIEW -->
+        <!-- ================================================================= -->
+        <section id="tab-overview" class="tab-pane active">
+            <!-- KPI Summary Cards -->
+            <div class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-icon-wrap icon-cyan">
+                        <i data-lucide="calendar"></i>
+                    </div>
+                    <div class="kpi-body">
+                        <div class="kpi-label">Historical Time Horizon</div>
+                        <div class="kpi-value" id="kpi-year-range">1901 – 2018</div>
+                        <div class="kpi-sub">118 Continuous Annual Observations</div>
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-icon-wrap icon-rose">
+                        <i data-lucide="alert-triangle"></i>
+                    </div>
+                    <div class="kpi-body">
+                        <div class="kpi-label">Historical Flood Years (YES)</div>
+                        <div class="kpi-value" id="kpi-flood-yes">60 Years</div>
+                        <div class="kpi-sub">50.85% Historical Prevalence</div>
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-icon-wrap icon-emerald">
+                        <i data-lucide="check-circle-2"></i>
+                    </div>
+                    <div class="kpi-body">
+                        <div class="kpi-label">Non-Flood Years (NO)</div>
+                        <div class="kpi-value" id="kpi-flood-no">58 Years</div>
+                        <div class="kpi-sub">49.15% Balanced Baseline</div>
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-icon-wrap icon-blue">
+                        <i data-lucide="droplets"></i>
+                    </div>
+                    <div class="kpi-body">
+                        <div class="kpi-label">Average Annual Rainfall</div>
+                        <div class="kpi-value" id="kpi-avg-rain">2,925.4 mm</div>
+                        <div class="kpi-sub">Long-Term Climatological Mean</div>
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-icon-wrap icon-purple">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <div class="kpi-body">
+                        <div class="kpi-label">Candidate Model Accuracy</div>
+                        <div class="kpi-value" id="kpi-accuracy">94.4%</div>
+                        <div class="kpi-sub">Held-Out Test Partition (2001–2018)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Two-Column Overview Layout -->
+            <div class="grid-2col mt-6">
+                <!-- Annual Trend Preview Card -->
+                <div class="panel-card">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <i data-lucide="trending-up"></i>
+                            <h3>Kerala Annual Rainfall Evolution (1901 – 2018)</h3>
+                        </div>
+                        <span class="badge-blue">HiveQL Query 4 & 10</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="chart-container" style="height: 320px;">
+                            <canvas id="overviewTrendChart"></canvas>
+                        </div>
+                        <div class="chart-legend-custom">
+                            <span><strong style="color: #06b6d4;">―</strong> Annual Rainfall (mm)</span>
+                            <span><strong style="color: #ef4444;">●</strong> Flood Deluge Years (YES)</span>
+                            <span><strong style="color: #10b981;">●</strong> Non-Flood Baseline (NO)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Climatological Monthly Profile -->
+                <div class="panel-card">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <i data-lucide="bar-chart-2"></i>
+                            <h3>Mean Monthly Rainfall Profile (Monsoon Surge)</h3>
+                        </div>
+                        <span class="badge-blue">HiveQL Query 3</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="chart-container" style="height: 320px;">
+                            <canvas id="overviewMonthlyChart"></canvas>
+                        </div>
+                        <p class="text-sm text-secondary mt-2">
+                            Southwest monsoon peaks sharply in <strong>June (651.6 mm)</strong> and <strong>July (698.2 mm)</strong>, accounting for the primary driver of major historical flood events.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Extreme Historical Years Table -->
+            <div class="grid-2col mt-6">
+                <div class="panel-card">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <i data-lucide="arrow-up-circle"></i>
+                            <h3>Top 5 Highest Rainfall Deluge Years</h3>
+                        </div>
+                    </div>
+                    <div class="panel-body table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Rank</th>
+                                    <th>Year</th>
+                                    <th>Annual Rainfall</th>
+                                    <th>Flood Status</th>
+                                    <th>Significance</th>
+                                </tr>
+                            </thead>
+                            <tbody id="top-wettest-tbody">
+                                <tr><td colspan="5" class="loading-state">Loading historical records...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="panel-card">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <i data-lucide="arrow-down-circle"></i>
+                            <h3>Top 5 Lowest Rainfall Deficit Years</h3>
+                        </div>
+                    </div>
+                    <div class="panel-body table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Rank</th>
+                                    <th>Year</th>
+                                    <th>Annual Rainfall</th>
+                                    <th>Flood Status</th>
+                                    <th>Significance</th>
+                                </tr>
+                            </thead>
+                            <tbody id="top-driest-tbody">
+                                <tr><td colspan="5" class="loading-state">Loading historical records...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- TAB 2: RAINFALL TRENDS & ANALYTICS -->
+        <!-- ================================================================= -->
+        <section id="tab-rainfall" class="tab-pane">
+            <div class="panel-card">
+                <div class="panel-header">
+                    <div class="panel-title">
+                        <i data-lucide="line-chart"></i>
+                        <h3>Comprehensive 118-Year Rainfall Time-Series (1901 – 2018)</h3>
+                    </div>
+                    <span class="badge-blue">Total 118 Annual Data Points</span>
+                </div>
+                <div class="panel-body">
+                    <div class="chart-container" style="height: 380px;">
+                        <canvas id="detailedTrendChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Decadal Analysis Table -->
+            <div class="panel-card mt-6">
+                <div class="panel-header">
+                    <div class="panel-title">
+                        <i data-lucide="layers"></i>
+                        <h3>Decadal Rainfall Trends and Flood Frequency (HiveQL Query 11)</h3>
+                    </div>
+                </div>
+                <div class="panel-body table-responsive">
+                    <table class="data-table" id="decadal-table">
+                        <thead>
+                            <tr>
+                                <th>Decade</th>
+                                <th>Years Recorded</th>
+                                <th>Average Annual Rain (mm)</th>
+                                <th>Flood Years (YES)</th>
+                                <th>Flood Frequency (%)</th>
+                                <th>Precipitation Pattern</th>
+                            </tr>
+                        </thead>
+                        <tbody id="decadal-tbody">
+                            <!-- Populated via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- TAB 3: FLOOD ANALYSIS -->
+        <!-- ================================================================= -->
+        <section id="tab-floods" class="tab-pane">
+            <div class="grid-2col">
+                <!-- Class Distribution Chart -->
+                <div class="panel-card">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <i data-lucide="pie-chart"></i>
+                            <h3>Historical Flood-Category Distribution</h3>
+                        </div>
+                        <span class="badge-blue">HiveQL Query 9</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="chart-container" style="height: 300px;">
+                            <canvas id="floodPieChart"></canvas>
+                        </div>
+                        <div class="chart-legend-custom">
+                            <span><strong style="color: #f43f5e;">■</strong> Flood Years: 60 (50.85%)</span>
+                            <span><strong style="color: #10b981;">■</strong> Non-Flood Years: 58 (49.15%)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rainfall Comparison by Class -->
+                <div class="panel-card">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <i data-lucide="git-commit"></i>
+                            <h3>Precipitation Disparity by Flood Class</h3>
+                        </div>
+                        <span class="badge-blue">HiveQL Query 10</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="chart-container" style="height: 300px;">
+                            <canvas id="floodComparisonChart"></canvas>
+                        </div>
+                        <div class="chart-legend-custom">
+                            <span><strong style="color: #06b6d4;">■</strong> Non-Flood Years (NO)</span>
+                            <span><strong style="color: #f43f5e;">■</strong> Flood Deluge Years (YES)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hydro-Meteorological Insight Card -->
+            <div class="panel-card mt-6">
+                <div class="panel-header">
+                    <div class="panel-title">
+                        <i data-lucide="help-circle"></i>
+                        <h3>Analytical Insights on Historical Flood Label Assignment</h3>
+                    </div>
+                </div>
+                <div class="panel-body text-secondary leading-relaxed">
+                    <p>Analysis of <code>kerala.csv</code> shows an average annual precipitation of <strong>3,269.0 mm</strong> in flood years compared to <strong>2,569.9 mm</strong> in non-flood years—a net surplus of <strong>+699.1 mm</strong>.</p>
+                    <p class="mt-2">Importantly, the highest recorded annual rainfall for a non-flood year is <strong>2,931.1 mm</strong> (1969) while the lowest for a flood year is <strong>2,923.1 mm</strong> (1991). This reveals that the historical label in the dataset strongly reflects an annual rainfall threshold boundary (~2,925 mm), which our machine learning models investigate through separate feature configurations.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- TAB 4: FLOOD PREDICTION FORM & SIMULATOR -->
+        <!-- ================================================================= -->
+        <section id="tab-prediction" class="tab-pane">
+            <div class="prediction-container">
+                <!-- Input Panel -->
+                <div class="panel-card form-panel">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <i data-lucide="sliders"></i>
+                            <h3>Monthly Rainfall Measurements (JAN – DEC)</h3>
+                        </div>
+                    </div>
+                    <div class="panel-body">
+                        <!-- Fast Simulation Presets -->
+                        <div class="preset-group">
+                            <span class="preset-label">Demonstration Presets:</span>
+                            <button type="button" class="btn-chip" id="preset-2018">2018 Catastrophic Deluge</button>
+                            <button type="button" class="btn-chip" id="preset-1924">1924 Great Flood</button>
+                            <button type="button" class="btn-chip" id="preset-normal">Normal Climatological Year</button>
+                            <button type="button" class="btn-chip" id="preset-1976">1976 Drought Deficit</button>
+                        </div>
+
+                        <form id="kerala-prediction-form" class="mt-4">
+                            <div class="form-group mb-4">
+                                <label for="pred-model-choice">Machine Learning Pipeline</label>
+                                <select id="pred-model-choice" class="form-control">
+                                    <option value="random_forest" selected>Calibrated Random Forest (Config A: 12 Monthly Features - Recommended)</option>
+                                    <option value="logistic_regression">Calibrated Logistic Regression (Baseline)</option>
+                                    <option value="config_b">Random Forest (Config B: Monthly + Annual Sum)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="inp-jan">January (mm)</label>
+                                    <input type="number" id="inp-jan" class="form-control month-input" step="0.1" min="0" value="12.2" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="inp-feb">February (mm)</label>
+                                    <input type="number" id="inp-feb" class="form-control month-input" step="0.1" min="0" value="15.6" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="inp-mar">March (mm)</label>
+                                    <input type="number" id="inp-mar" class="form-control month-input" step="0.1" min="0" value="36.7" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="inp-apr">April (mm)</label>
+                                    <input type="number" id="inp-apr" class="form-control month-input" step="0.1" min="0" value="110.3" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="inp-may">May (mm)</label>
+                                    <input type="number" id="inp-may" class="form-control month-input" step="0.1" min="0" value="228.6" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="inp-jun">June (Monsoon Onset) (mm)</label>
+                                    <input type="number" id="inp-jun" class="form-control month-input" step="0.1" min="0" value="651.6" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="inp-jul">July (Monsoon Peak) (mm)</label>
+                                    <input type="number" id="inp-jul" class="form-control month-input" step="0.1" min="0" value="698.2" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="inp-aug">August (mm)</label>
+                                    <input type="number" id="inp-aug" class="form-control month-input" step="0.1" min="0" value="430.4" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="inp-sep">September (mm)</label>
+                                    <input type="number" id="inp-sep" class="form-control month-input" step="0.1" min="0" value="246.2" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="inp-oct">October (Post-Monsoon) (mm)</label>
+                                    <input type="number" id="inp-oct" class="form-control month-input" step="0.1" min="0" value="293.2" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="inp-nov">November (mm)</label>
+                                    <input type="number" id="inp-nov" class="form-control month-input" step="0.1" min="0" value="162.3" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="inp-dec">December (mm)</label>
+                                    <input type="number" id="inp-dec" class="form-control month-input" step="0.1" min="0" value="40.0" required>
+                                </div>
+                            </div>
+
+                            <!-- Real-time Sum Counters -->
+                            <div class="metric-row mt-4">
+                                <div class="metric-mini">
+                                    <span class="mini-label">Calculated Annual Total</span>
+                                    <span class="mini-value" id="calc-annual-val">2,925.1 mm</span>
+                                </div>
+                                <div class="metric-mini">
+                                    <span class="mini-label">Monsoon Total (Jun-Sep)</span>
+                                    <span class="mini-value" id="calc-monsoon-val">2,026.4 mm</span>
+                                </div>
+                                <div class="metric-mini">
+                                    <span class="mini-label">Threshold Reference</span>
+                                    <span class="mini-value" style="color:#f59e0b;">~2,925 mm</span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn-primary w-full mt-6" id="btn-predict-kerala">
+                                <i data-lucide="zap"></i> Classify Historical Flood Category
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Prediction Results Panel -->
+                <div class="panel-card result-panel">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <i data-lucide="shield-alert"></i>
+                            <h3>Prediction & Decision Support Output</h3>
+                        </div>
+                    </div>
+                    <div class="panel-body">
+                        <!-- Radial Gauge Meter -->
+                        <div class="gauge-card" style="margin: 0 auto; max-width: 240px;">
+                            <div class="gauge-title">Calibrated Flood Probability</div>
+                            <div class="gauge-circle-wrap">
+                                <div class="circular-progress" id="prob-circle">
+                                    <div class="inner-value" id="prob-value">--%</div>
+                                </div>
+                            </div>
+                            <div class="risk-badge-wrap">
+                                <span class="risk-badge badge-neutral" id="risk-category-badge">Awaiting Input</span>
+                            </div>
+                        </div>
+
+                        <!-- Decision Advisory Box -->
+                        <div class="advisory-box mt-6" id="advisory-box">
+                            <div class="advisory-header">
+                                <i data-lucide="compass"></i>
+                                <h4 id="advisory-headline">Predicted Historical Category: --</h4>
+                            </div>
+                            <p id="advisory-text" class="advisory-text">Select a preset or enter 12 monthly rainfall values to calculate calibrated flood probability and risk advisory.</p>
+                        </div>
+
+                        <!-- Technical Metrics Row -->
+                        <div class="metric-row mt-4">
+                            <div class="metric-mini">
+                                <span class="mini-label">Predicted Class</span>
+                                <span class="mini-value" id="res-pred-class">--</span>
+                            </div>
+                            <div class="metric-mini">
+                                <span class="mini-label">Model Pipeline</span>
+                                <span class="mini-value" id="res-model-used">Random Forest</span>
+                            </div>
+                            <div class="metric-mini">
+                                <span class="mini-label">Confidence (NO)</span>
+                                <span class="mini-value" id="res-prob-no">--%</span>
+                            </div>
+                        </div>
+
+                        <div class="panel-tag mt-4 text-center" style="display:block;">
+                            <small id="res-timestamp">Timestamp: --</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Predictions Log -->
+            <div class="panel-card mt-6">
+                <div class="panel-header">
+                    <div class="panel-title">
+                        <i data-lucide="history"></i>
+                        <h3>Interactive Session Predictions History</h3>
+                    </div>
+                </div>
+                <div class="panel-body table-responsive">
+                    <table class="data-table" id="predictions-log-table">
+                        <thead>
+                            <tr>
+                                <th>Timestamp</th>
+                                <th>Model Pipeline</th>
+                                <th>Annual Total</th>
+                                <th>Monsoon Total</th>
+                                <th>Probability (YES)</th>
+                                <th>Predicted Category</th>
+                                <th>Risk Tier</th>
+                            </tr>
+                        </thead>
+                        <tbody id="predictions-log-tbody">
+                            <tr><td colspan="7" class="loading-state">No predictions generated in this session yet.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- TAB 5: MODEL EVALUATION & GOVERNANCE -->
+        <!-- ================================================================= -->
+        <section id="tab-performance" class="tab-pane">
+            <!-- Comparative Metrics Table -->
+            <div class="panel-card">
+                <div class="panel-header">
+                    <div class="panel-title">
+                        <i data-lucide="check-circle-2"></i>
+                        <h3>Empirical Model Comparison on Chronological Held-Out Test Set (2001–2018)</h3>
+                    </div>
+                    <span class="badge-blue">18 Test Years (8 YES, 10 NO)</span>
+                </div>
+                <div class="panel-body table-responsive">
+                    <table class="data-table" id="eval-metrics-table">
+                        <thead>
+                            <tr>
+                                <th>Architecture / Pipeline</th>
+                                <th>Accuracy</th>
+                                <th>Precision (YES)</th>
+                                <th>Recall (YES)</th>
+                                <th>F1-Score</th>
+                                <th>ROC-AUC</th>
+                                <th>Brier Score</th>
+                            </tr>
+                        </thead>
+                        <tbody id="eval-metrics-tbody">
+                            <!-- Populated via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Feature Importance & Confusion Matrix -->
+            <div class="grid-2col mt-6">
+                <!-- Feature Importances -->
+                <div class="panel-card">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <i data-lucide="bar-chart"></i>
+                            <h3>Monthly Rainfall Feature Importance (Random Forest Gini Impurity)</h3>
+                        </div>
+                    </div>
+                    <div class="panel-body">
+                        <div class="chart-container" style="height: 300px;">
+                            <canvas id="featureImportanceChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Confusion Matrix -->
+                <div class="panel-card">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <i data-lucide="grid"></i>
+                            <h3>Random Forest Confusion Matrix (2001–2018 Test)</h3>
+                        </div>
+                    </div>
+                    <div class="panel-body">
+                        <div class="cm-grid">
+                            <div class="cm-cell cell-tn">
+                                <span class="cm-val" id="cm-rf-tn">8</span>
+                                <span class="cm-lbl">True Negatives (TN)</span>
+                            </div>
+                            <div class="cm-cell cell-fp">
+                                <span class="cm-val" id="cm-rf-fp">2</span>
+                                <span class="cm-lbl">False Positives (FP)</span>
+                            </div>
+                            <div class="cm-cell cell-fn">
+                                <span class="cm-val" id="cm-rf-fn">1</span>
+                                <span class="cm-lbl">False Negatives (FN)</span>
+                            </div>
+                            <div class="cm-cell cell-tp">
+                                <span class="cm-val" id="cm-rf-tp">7</span>
+                                <span class="cm-lbl">True Positives (TP)</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-secondary mt-4">
+                            <strong>Sensitivity (Recall for Flood Years):</strong> 87.5% (7 out of 8 actual historical flood events in the 2001–2018 window correctly identified).
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- TAB 6: HADOOP, HDFS & APACHE HIVE -->
+        <!-- ================================================================= -->
+        <section id="tab-bigdata" class="tab-pane">
+            <div class="panel-card">
+                <div class="panel-header">
+                    <div class="panel-title">
+                        <i data-lucide="database"></i>
+                        <h3>Big Data Processing Architecture: Hadoop, HDFS & Apache Hive</h3>
+                    </div>
+                </div>
+                <div class="panel-body">
+                    <!-- Flow Diagram -->
+                    <div class="arch-flow-diagram">
+                        <div class="flow-step">
+                            <div class="step-badge">1. Raw Storage</div>
+                            <h4>HDFS Storage Layer</h4>
+                            <p>/flood_prediction/raw/kerala.csv</p>
+                        </div>
+                        <div class="flow-arrow"><i data-lucide="arrow-right"></i></div>
+                        <div class="flow-step">
+                            <div class="step-badge">2. Hive Schema</div>
+                            <h4>External Table</h4>
+                            <p>kerala_rainfall_raw (118 rows)</p>
+                        </div>
+                        <div class="flow-arrow"><i data-lucide="arrow-right"></i></div>
+                        <div class="flow-step">
+                            <div class="step-badge">3. HiveQL Analytics</div>
+                            <h4>Data Processing</h4>
+                            <p>13 analytical queries, decadal rollups</p>
+                        </div>
+                        <div class="flow-arrow"><i data-lucide="arrow-right"></i></div>
+                        <div class="flow-step">
+                            <div class="step-badge">4. Machine Learning</div>
+                            <h4>Scikit-Learn Pipeline</h4>
+                            <p>Calibrated Random Forest & Logistic Reg</p>
+                        </div>
+                        <div class="flow-arrow"><i data-lucide="arrow-right"></i></div>
+                        <div class="flow-step">
+                            <div class="step-badge">5. Web Service</div>
+                            <h4>FastAPI + Dashboard</h4>
+                            <p>Interactive classification & visual charts</p>
+                        </div>
+                    </div>
+
+                    <div class="grid-2col mt-8">
+                        <div>
+                            <h4>Apache Hive Schema (create_tables.hql)</h4>
+                            <pre class="code-snippet">
+CREATE DATABASE IF NOT EXISTS flood_db;
+USE flood_db;
+
+CREATE EXTERNAL TABLE kerala_rainfall_raw (
+    subdivision STRING, year INT,
+    jan DOUBLE, feb DOUBLE, mar DOUBLE,
+    apr DOUBLE, may DOUBLE, jun DOUBLE,
+    jul DOUBLE, aug DOUBLE, sep DOUBLE,
+    oct DOUBLE, nov DOUBLE, dec DOUBLE,
+    annual_rainfall DOUBLE, floods STRING
+)
+ROW FORMAT DELIMITED FIELDS TERMINATED BY ','
+LOCATION '/flood_prediction/raw/'
+TBLPROPERTIES ("skip.header.line.count"="1");</pre>
+                        </div>
+
+                        <div>
+                            <h4>HDFS Commands & Emulation Support</h4>
+                            <pre class="code-snippet">
+# 1. Create HDFS Storage Hierarchies
+hdfs dfs -mkdir -p /flood_prediction/raw
+hdfs dfs -mkdir -p /flood_prediction/processed
+hdfs dfs -mkdir -p /flood_prediction/analytics
+
+# 2. Ingest raw dataset
+hdfs dfs -put -f data/raw/kerala.csv /flood_prediction/raw/
+
+# 3. Execute Hive Analytics
+hive -f hadoop-hive/create_tables.hql
+hive -f hadoop-hive/data_analysis.hql</pre>
+                            <p class="text-sm text-secondary mt-3">
+                                <em>Runtime notice:</em> If running on a student laptop without Hadoop/Hive installed, the transparent fallback engine executes all 13 queries locally via <code>python hadoop-hive/local_hive_runner.py</code>.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+        <div class="footer-inner">
+            <p>© 2026 Kerala Flood Prediction System • Big Data Analytics & Machine Learning Project</p>
+            <p class="academic-note">Decision-Support System for Disaster Preparedness • Dataset: IMD Kerala Historical Rainfall (1901–2018)</p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="/static/dashboard.js"></script>
+</body>
+</html>

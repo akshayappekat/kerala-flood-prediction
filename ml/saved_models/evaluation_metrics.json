@@ -1,0 +1,78 @@
+{
+    "dataset_summary": {
+        "total_records": 118,
+        "train_records": 100,
+        "test_records": 18,
+        "test_years": "2001-2018",
+        "test_flood_yes": 8,
+        "test_flood_no": 10
+    },
+    "candidate_random_forest": {
+        "model_name": "Random Forest (Config A: Monthly Only)",
+        "accuracy": 0.8333,
+        "precision_yes": 0.7778,
+        "recall_yes": 0.875,
+        "f1_score": 0.8235,
+        "precision_no": 0.8889,
+        "recall_no": 0.8,
+        "roc_auc": 0.9625,
+        "brier_score": 0.0902,
+        "confusion_matrix": {
+            "true_negative": 8,
+            "false_positive": 2,
+            "false_negative": 1,
+            "true_positive": 7
+        }
+    },
+    "baseline_logistic_regression": {
+        "model_name": "Logistic Regression (Config A: Baseline)",
+        "accuracy": 0.9444,
+        "precision_yes": 0.8889,
+        "recall_yes": 1.0,
+        "f1_score": 0.9412,
+        "precision_no": 1.0,
+        "recall_no": 0.9,
+        "roc_auc": 1.0,
+        "brier_score": 0.0565,
+        "confusion_matrix": {
+            "true_negative": 9,
+            "false_positive": 1,
+            "false_negative": 0,
+            "true_positive": 8
+        }
+    },
+    "decision_tree": {
+        "model_name": "Decision Tree (Config A)",
+        "accuracy": 0.8889,
+        "precision_yes": 0.8,
+        "recall_yes": 1.0,
+        "f1_score": 0.8889,
+        "precision_no": 1.0,
+        "recall_no": 0.8,
+        "roc_auc": 0.9,
+        "brier_score": 0.1131,
+        "confusion_matrix": {
+            "true_negative": 8,
+            "false_positive": 2,
+            "false_negative": 0,
+            "true_positive": 8
+        }
+    },
+    "configuration_b_benchmark": {
+        "model_name": "Random Forest (Config B: Monthly + Annual)",
+        "accuracy": 0.9444,
+        "precision_yes": 0.8889,
+        "recall_yes": 1.0,
+        "f1_score": 0.9412,
+        "precision_no": 1.0,
+        "recall_no": 0.9,
+        "roc_auc": 0.9875,
+        "brier_score": 0.0493,
+        "confusion_matrix": {
+            "true_negative": 9,
+            "false_positive": 1,
+            "false_negative": 0,
+            "true_positive": 8
+        }
+    }
+}
